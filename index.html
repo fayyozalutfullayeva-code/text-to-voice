@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+     
+  <div class="app">
+
+    <header class="header">
+      <div class="header-icon">🍽️</div>
+      <div>
+        <h1 class="header-title">Ovqat Retseptlari</h1>
+        <p class="header-sub">Retseptni tanlang va ovozini eshiting</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="left">
+        <div class="section-label">RETSEPTLAR</div>
+        <div class="recipe-list" id="recipeList"></div>
+      </div>
+
+    
+      <div class="right">
+
+        <div class="section-label">TAYYORLASH BOSQICHLARI</div>
+        <div class="steps-box" id="stepsBox">
+          <p class="empty-txt">Retsept tanlang</p>
+        </div>
+
+        <div class="section-label" style="margin-top: 1.25rem;">TEXT TO VOICE</div>
+        <div class="tts-box">
+          <p class="tts-label">Matn kiriting</p>
+          <textarea id="ttsText" placeholder="Matn kiriting"></textarea>
+
+          <select id="ttsVoice"></select>
+
+          <button class="fill-btn" id="fillBtn">
+             Tanlangan retseptni matnga chiqarish
+          </button>
+
+          <button class="speak-btn" id="speakBtn">
+            Ovoz chiqarish
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  
+
+
+    <script src="script.js"></script>
+</body>
+</html>
